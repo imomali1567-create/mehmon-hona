@@ -5,6 +5,7 @@ export const PRESET_IMAGES = [
   { label: 'Executive Deluxe', url: '/images/room-luxury.jpg' },
   { label: 'Grand Family Suite', url: '/images/room-family.jpg' },
   { label: 'Classic Comfort', url: '/images/room-standard.jpg' },
+  { label: 'Marble Bath Sanctuary', url: '/images/room-bath.jpg' },
   { label: 'Royal Spa & Pool', url: '/images/amenity-spa.jpg' },
   { label: 'Rooftop Restaurant', url: '/images/amenity-restaurant.jpg' },
   { label: 'Grand Lobby Lounge', url: '/images/amenity-lounge.jpg' },
@@ -28,7 +29,7 @@ export const INITIAL_ROOMS = [
     image: '/images/room-presidential.jpg',
     gallery: [
       '/images/room-presidential.jpg',
-      '/images/amenity-lounge.jpg',
+      '/images/room-bath.jpg',
       '/images/amenity-spa.jpg',
     ],
     name: {
@@ -69,8 +70,8 @@ export const INITIAL_ROOMS = [
     image: '/images/room-luxury.jpg',
     gallery: [
       '/images/room-luxury.jpg',
+      '/images/room-bath.jpg',
       '/images/amenity-restaurant.jpg',
-      '/images/amenity-spa.jpg',
     ],
     name: {
       uz: 'Ijroiya Deluxe Lyuks',
@@ -110,8 +111,8 @@ export const INITIAL_ROOMS = [
     image: '/images/room-family.jpg',
     gallery: [
       '/images/room-family.jpg',
+      '/images/room-bath.jpg',
       '/images/amenity-lounge.jpg',
-      '/images/hero-hotel.jpg',
     ],
     name: {
       uz: 'Grand Oilaviy Rezidensiya',
@@ -149,7 +150,7 @@ export const INITIAL_ROOMS = [
     status: 'available',
     featured: false,
     image: '/images/room-standard.jpg',
-    gallery: ['/images/room-standard.jpg', '/images/amenity-restaurant.jpg'],
+    gallery: ['/images/room-standard.jpg', '/images/room-bath.jpg', '/images/amenity-restaurant.jpg'],
     name: {
       uz: 'Klassik Komfort King',
       ru: 'Классик Комфорт King',
@@ -574,6 +575,9 @@ export const INITIAL_GALLERY = [
   { id: 'g-4', url: '/images/amenity-restaurant.jpg', title: { uz: 'Sky Panoramik Restoran', ru: 'Панорамный Ресторан', en: 'Rooftop Dining' } },
   { id: 'g-5', url: '/images/amenity-lounge.jpg', title: { uz: 'Grand Lobby Atrium', ru: 'Гранд Лобби Атриум', en: 'Grand Lobby Lounge' } },
   { id: 'g-6', url: '/images/room-luxury.jpg', title: { uz: 'Deluxe Balkonli Lyuks', ru: 'Делюкс с балконом', en: 'Executive Deluxe Suite' } },
+  { id: 'g-7', url: '/images/room-bath.jpg', title: { uz: 'Marmar Spa Vanna', ru: 'Мраморная ванная', en: 'Marble Bath Sanctuary' } },
+  { id: 'g-8', url: '/images/room-family.jpg', title: { uz: 'Grand Oilaviy Rezidensiya', ru: 'Семейная Резиденция', en: 'Grand Family Residence' } },
+  { id: 'g-9', url: '/images/room-standard.jpg', title: { uz: 'Klassik Komfort King', ru: 'Классик Комфорт', en: 'Classic Comfort King' } },
 ];
 
 export const REVENUE_CHART_DATA = {
